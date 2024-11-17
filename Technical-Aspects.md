@@ -1,2 +1,8 @@
-* Implementation Language: Primarily Android Java/Kotlin, using libraries for computer vision and OCR.
-* Dependencies: Google ML Kit, Tesseract OCR, OpenCV for preprocessing, and Android Camera APIs.
+
+
+### Tools and Technologies:
+- **Implementation Language**: Primarily Android Java/Kotlin.
+- **Libraries**: Google ML Kit, Tesseract OCR, OpenCV for preprocessing.
+- **Hardware**: Android Pixel 6 camera for image capture.
+
+[Back to Home](Home.md)
