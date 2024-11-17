@@ -26,12 +26,12 @@ Below is the block diagram illustrating the core architecture of the project:
 ---
 
 ### **Explore the Wiki**
-- [Introduction and Problem Statement](#)
-- [Literature Review](#)
-- [Sensor Possibilities](#)
-- [Methodologies](#)
-- [Technical Aspects](#)
-- [Future Improvements](#)
-- [References](#)
+- [Introduction and Problem Statement](Introduction.md)
+- [Literature Review](Literature_Review.md)
+- [Sensor Possibilities](Sensor_Possibilities.md)
+- [Methodologies](Methodologies.md)
+- [Technical Aspects](Technical_Aspects.md)
+- [Future Improvements](Future_Improvements.md)
+- [References](References.md)
 
 ---
