@@ -1,3 +1,8 @@
-* **Enhanced Parsing:** Improved context-based parsing for better accuracy.
-* **Real-Time Feedback:** Implementing real-time feedback as the document is processed.
-* **Broader Document Support:** Extending functionality to support various document types beyond medical bills.
+
+
+### Possible Enhancements:
+- **Enhanced Parsing**: Improved context-based parsing for better accuracy.
+- **Real-Time Feedback**: Implementing real-time feedback during document processing.
+- **Broader Document Support**: Expanding to handle various types of documents beyond medical bills.
+
+[Back to Home](Home.md)
