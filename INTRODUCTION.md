@@ -1,8 +1,9 @@
-Project Title: Application Assisting Visually Impaired Individuals in Understanding Medical Bills
+# **Introduction and Problem Statement**
 
-Overview:
-This project addresses the challenge visually impaired individuals face in reading and comprehending medical bills, which often contain scattered and complex information. The application leverages computer vision and natural language processing (NLP) to extract key elements, such as procedure names, descriptions, and costs and converts them into audible speech for independent accessibility.
+Visually impaired individuals often rely on external help to read and comprehend their medical bills. The complexity and length of these documents, combined with the critical financial information they contain, make it imperative to provide an accessible and independent solution.
 
-Motivation:
-Standard screen readers often fall short in handling structured financial documents, and this project provides a more tailored solution, empowering visually impaired users to understand their medical expenses independently.
+Existing solutions, such as screen readers, may not efficiently capture structured data like procedure names, descriptions, and corresponding costs, which are often scattered across pages in an inconsistent manner.
 
+This project will address these issues by developing a computer vision-based system that detects key elements in a medical bill – specifically focusing on the cost amount, procedure names, and descriptions. These elements will be extracted, processed, and converted into speech output, empowering visually impaired users with a clear understanding of their medical expenses without requiring additional assistance.
+
+[Back to Home](Home.md)
