@@ -1,4 +1,5 @@
 
+
 - [A. P. Viet et al., 2022](https://ieeexplore.ieee.org/document/9953768)  
   Towards An Accurate and Effective Printed Document Reader for Visually Impaired People.
 
@@ -10,3 +11,5 @@
 
 - [V. C. Wable et al., 2024](https://ieeexplore.ieee.org/document/10602441)  
   Experimental Evaluation of Smart Camera-based Reading Assistance for Visually Impaired People using Optical Character Recognition Logic.
+
+[Back to Home](Home.md)
