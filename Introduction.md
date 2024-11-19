@@ -6,4 +6,4 @@ Existing solutions, such as screen readers, may not efficiently capture structur
 
 This project will address these issues by developing a computer vision-based system that detects key elements in a medical bill – specifically focusing on the cost amount, procedure names, and descriptions. These elements will be extracted, processed, and converted into speech output, empowering visually impaired users with a clear understanding of their medical expenses without requiring additional assistance.
 
-[Back to Home](Home.md)
+[Back to Home](01_Home.md)
