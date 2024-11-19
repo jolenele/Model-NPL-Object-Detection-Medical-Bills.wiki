@@ -5,4 +5,4 @@
 - **OCR (Optical Character Recognition) Sensors**: Employs OCR libraries like Google ML Kit or Tesseract to extract key text from images.
 - **Light Sensors**: Helps optimize image capture in low-light environments, ensuring readability.
 
-[Back to Home](Home.md)
+[Back to Home](01_Home.md)
