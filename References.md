@@ -12,4 +12,4 @@
 - [V. C. Wable et al., 2024](https://ieeexplore.ieee.org/document/10602441)  
   Experimental Evaluation of Smart Camera-based Reading Assistance for Visually Impaired People using Optical Character Recognition Logic.
 
-[Back to Home](Home.md)
+[Back to Home](01_Home.md)
