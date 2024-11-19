@@ -5,4 +5,4 @@
 - **Libraries**: Google ML Kit, Tesseract OCR, OpenCV for preprocessing.
 - **Hardware**: Android Pixel 6 camera for image capture.
 
-[Back to Home](Home.md)
+[Back to Home](01_Home.md)
