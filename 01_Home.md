@@ -27,7 +27,7 @@ Below is the block diagram illustrating the core architecture of the project:
 
 ### **Explore the Wiki**
 - [Introduction and Problem Statement](Introduction)
-- [Literature Review](Literature_Review)
+- [Literature Review](Literature Review)
 - [Sensor Possibilities](Sensor_Possibilities)
 - [Methodologies](Methodologies.md)
 - [Technical Aspects](Technical_Aspects)
