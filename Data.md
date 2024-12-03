@@ -54,4 +54,6 @@ Feel free to reach out with questions, suggestions, or contributions through the
 --- 
 
 Google Drive location: https://drive.google.com/drive/folders/1iSy3RHSC8vLNuwAC-t7cN2pUjXqbPuKJ?usp=sharing
+
+
 Roboflow: https://universe.roboflow.com/jo-space/receipt_detecttion-fasym
