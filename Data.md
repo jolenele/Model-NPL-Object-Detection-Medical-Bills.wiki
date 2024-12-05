@@ -4,12 +4,11 @@
 ## **Class Descriptions**
 Here are the current class types in the dataset and their descriptions:
 
-
-- **Title**: Identifies the name of the receipt's issuing vendor or establishment.
-- **Address**: Identifies the address of the receipt's issuing vendor or establishment.
-- **Date**: Detects the transaction date printed on the receipt.
-- **Item Description**: Captures the list of purchased items and their corresponding prices.
-- **Total**: Locates the final amount to be paid or paid."
+- **Title**: 2033 annotations - Identifies the name of the receipt's issuing vendor or establishment.
+- **Address**: 2083 annotations - Identifies the address of the receipt's issuing vendor or establishment.
+- **Date**: 2517 annotations - Detects the transaction date printed on the receipt.
+- **Item Description**: 1857 annotations - Captures the list of purchased items and their corresponding prices.
+- **Total**: 1900 annotations - Locates the final amount to be paid or paid."
 
 ---
 
@@ -18,7 +17,15 @@ Here are the current class types in the dataset and their descriptions:
   - Training: 1.3k images
   - Validation: 281 images
   - Testing: 272 images
+  - Null Examples: 0
+  - Average Image Size: 0.75 mp
+  - Median Image Ratio: 709x1024
+  - Null Examples: 0
+
 - **Annotation Progress**: 100% of images labeled
+  - Number of Annotations: 10390
+  - Missing Annotations: 0
+  - Average 5.6 annotations per image across 5 classes
 
 ---
 
