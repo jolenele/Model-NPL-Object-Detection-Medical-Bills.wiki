@@ -34,4 +34,16 @@ Results for 10 unique test images and the input and the results of detection:
 ### Sample 8
 ![sample8](https://github.com/user-attachments/assets/37ec5844-0f9d-47e6-bb1c-0caa5fb5d04a)
 
+### Sample 9
+![sample2](https://github.com/user-attachments/assets/455badac-3097-4969-9a28-e9a343295d32)
+
+### Sample 10
+![sample3](https://github.com/user-attachments/assets/7a62daa0-76d6-4f86-8b31-af47cc300954)
+
+### Sample 11
+![sample1](https://github.com/user-attachments/assets/e89fdbcd-ea5c-4c2f-80cf-e020239acbcc)
+
+### Sample 12
+![sample4](https://github.com/user-attachments/assets/e55bf1d2-d003-4b31-bc63-a021b6a08440)
+
 More testing images can be found on the colab code
