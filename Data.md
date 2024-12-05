@@ -1,4 +1,4 @@
-# **Receipt Detection Project**
+# **Receipts Detection Project**
 
 
 ## **Class Descriptions**
@@ -12,7 +12,7 @@ Here are the current class types in the dataset and their descriptions:
 
 ---
 
-## **Current Status**
+## **Dataset Analytics**
 - **Dataset Size**: 1,857 images currently in the dataset
   - Training: 1.3k images
   - Validation: 281 images
@@ -26,6 +26,40 @@ Here are the current class types in the dataset and their descriptions:
   - Number of Annotations: 10390
   - Missing Annotations: 0
   - Average 5.6 annotations per image across 5 classes
+
+
+- **Dimension Insights**:
+The dashed lines represent the median width (709 px) and median height (1024 px) of images 
+  - A large cluster of images is concentrated near smaller dimensions, suggesting that many images in this dataset are compact.
+  - A few outliers have significantly larger dimensions, which could correspond to "jumbo" or oversized images.
+  - The clustering around the origin indicates that most images have relatively similar height-to-width ratios.
+
+![dimension1](https://github.com/user-attachments/assets/5c8f73b8-0366-4c4b-a80f-d374dcf64e42)
+![dimension2](https://github.com/user-attachments/assets/e2b027ba-13e2-4488-932d-f2d92d8427d5)
+
+1. Size Breakdown:
+   - Jumbo images (49.9%):** Almost half the dataset consists of large-sized images.
+   - Large images (44.7%):** A considerable portion of the dataset falls into this size.
+   - Medium (5.3%) and Small (0.1%):** These are rare, indicating a dataset heavily skewed towards larger images.
+   - Implication:** If these images are used for model training, the dataset size distribution could bias the model to perform better on larger images.
+
+2. Aspect Ratios:
+   - Extra Tall (62.6%):*** The majority of the dataset consists of vertically elongated images, which could influence tasks like object detection or image segmentation.
+   - Square (37.4%):** A significant portion of the dataset includes square images, which are generally easier for models to process due to uniform dimensions.
+   - Implication:** Aspect ratio imbalances might require preprocessing (e.g., cropping or resizing) to prevent biases in tasks like classification or detection.
+
+
+
+- **Histogram of Object Count by Image**:
+Overview of how many classes are annotated in each image
+
+![histogram](https://github.com/user-attachments/assets/0513226e-06ea-47c5-a3dd-43f31cacccbb)
+
+   - The majority of images (1,675 out of the total) have **5-7 annotations**. This represents the bulk of the dataset and indicates that most images have a medium level of complexity in terms of labeled objects or features.
+   - **2-4 annotations:** A smaller number of images (132) fall into this range, representing simpler images with fewer elements of interest.
+   - **8-10 and 11-13 annotations:** These are rare, showing that very complex images with many annotations are relatively uncommon.
+   - The histogram does not show any images with 0 or 1 annotation, which suggests that the dataset is curated to include a minimum annotation complexity, potentially focusing on scenarios with multiple objects or features per image.
+   - Since most images have 5-7 annotations, the model may be biased toward handling medium-complexity scenarios. If images with fewer or more annotations are critical, additional balancing or data augmentation might be needed.
 
 ---
 
